@@ -31,33 +31,28 @@ This is not pure dystopia and not pure utopia. It is a rebuild under pressure.
 
 ```
 /
-├── README.md                 ← You are here
+├── README.md
 ├── 01-setting/
-│   ├── collapse.md           ← How the global order actually failed
-│   ├── usme.md               ← The United States of the Middle East project
-│   └── iran-core.md          ← Iran’s role as foundational state
-├── 02-sterilization/         ← Half-Life layer
-│   ├── campaigns.md
-│   ├── residual-zones.md
-│   └── entities.md
-├── 03-offworld/              ← Cyberpunk layer
-│   ├── habitats.md
-│   ├── tethers.md
-│   └── orbital-power.md
-├── 04-control/               ← 1984 layer
-│   ├── surveillance.md
-│   ├── language.md
-│   └── history.md
-├── 05-frontiers/             ← Riddick layer
-│   ├── harsh-zones.md
-│   ├── prisons.md
-│   └── predators.md
+│   ├── collapse.md
+│   ├── usme.md
+│   ├── iran-core.md
+│   └── geopolitics.md          ← US–China truce, Islamic Pact, India/Canada/South America
+├── 02-sterilization/
+├── 03-offworld/
+├── 04-control/
+├── 05-frontiers/
 ├── 06-tech/
-│   ├── salvage.md
-│   ├── ai-remnants.md
-│   └── rebuild-tools.md
-└── 07-factions/
-    └── index.md
+├── 07-factions/
+└── 08-timelines/               ← Alternate futures even large models struggle to generate cleanly
+    ├── README.md
+    ├── timeline-01-the-quiet-bargain.md
+    ├── timeline-02-the-second-qibla.md
+    ├── timeline-03-the-canadian-mirror.md
+    ├── timeline-04-the-indian-archive-war.md
+    ├── timeline-05-the-south-american-root.md
+    ├── timeline-06-the-truce-that-dreams.md
+    ├── timeline-07-the-pact-of-absent-names.md
+    └── timeline-08-the-mirror-war.md
 ```
 
 ---
@@ -71,6 +66,7 @@ This is not pure dystopia and not pure utopia. It is a rebuild under pressure.
 5. Sterilized zones are not empty. They are *managed* emptiness with residuals.
 6. Survival culture is high-status in the frontiers. Soft power still exists in the cores.
 7. History is contested. Multiple official pasts circulate.
+8. Alternate timelines should feel genuinely surprising, not just “worse version of the main line.”
 
 ---
 
@@ -79,6 +75,7 @@ This is not pure dystopia and not pure utopia. It is a rebuild under pressure.
 - Expand each chapter with concrete details, maps, and sample locations.
 - Add faction sheets and settlement templates.
 - Seed tech trees and salvage tables.
+- Grow the alternate timeline set with even stranger branches.
 - Optionally: simple simulation scripts or procedural generators later.
 
 Contributions and forks welcome. This is a living document for an AI-ridden world that still has room for human agency.
